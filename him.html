@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You, My Love ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial, sans-serif;
+    background:url("y.jpg") center center/cover no-repeat;
+}
+
+.container{
+    width:90%;
+    max-width:850px;
+    max-height:90vh;
+    background:rgba(255,255,255,0.88);
+    padding:30px;
+    border-radius:20px;
+    overflow-y:auto;
+    box-shadow:0 8px 20px rgba(0,0,0,.3);
+}
+
+.container::-webkit-scrollbar{
+    width:8px;
+}
+
+.container::-webkit-scrollbar-thumb{
+    background:#888;
+    border-radius:10px;
+}
+
+.container::-webkit-scrollbar-track{
+    background:#eee;
+}
+
+h2{
+    margin-bottom:10px;
+}
+
+p{
+    margin-bottom:20px;
+}
+
+button{
+    padding:12px 30px;
+    margin:10px;
+    border:none;
+    border-radius:30px;
+    background:black;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+#messagePage{
+    display:none;
+}
+
+.message{
+    font-family:Arial, sans-serif;
+    font-size:18px;
+    color:black;
+    line-height:1.8;
+    text-align:left;
+    white-space:pre-line;
+    padding:10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- First Page -->
+    <div id="homePage">
+        <h2>❤️ For You, My Love ❤️</h2>
+        <p>Tap the button below to read my heart.</p>
+
+        <button onclick="showMessage()">Start</button>
+    </div>
+
+    <!-- Message Page -->
+    <div id="messagePage">
+
+        <div class="message">
+
+There's also something I want to clear up because it's been weighing on my heart. About those TikTok lives, I never joined them because I wanted to get close to him or because of the free coffee he kept offering. You know me better than anyone. I'm not that kind of girl, and I'm not someone who seeks attention from other guys.
+
+I was never interested in him, and I never had any intention of meeting him or entertaining him. I was simply being polite, and I realize now that my actions may have looked different from how I meant them. I'm sorry for putting you in a position where you had reasons to doubt me.
+
+The truth is, if all I wanted was someone to treat me or buy me coffee, I would never have looked anywhere else because you were always enough for me. My heart wasn't looking for another person it has always been with you. I understand why you were hurt, and I don't expect you to forget everything overnight. I only hope you'll believe me when I say that I never wanted anyone else, and I never wanted to replace you.
+
+I've been thinking about everything that's happened between us these past few months and days. I know I've made mistakes, and I'm truly sorry for all the pain and disappointment I caused. If I could go back and do things differently, I would. I carry the weight of my mistakes every day, and I genuinely regret them.
+
+I also want to apologize for the things I said that hurt you. I know some of my words made you question my love and my loyalty, and I'm deeply sorry for that. The truth is, those things I said were never real. They didn't come from my heart. I know myself, and I know that no matter what happens, my heart has only ever been yours. I have never wanted anyone else because, to me, you have always been enough. Even when I was hurt, emotional, or overwhelmed, it never changed the fact that I only wanted you.
+
+Even though we're not together right now and we're miles apart, my feelings for you haven't changed. I still love you with all my heart. Distance has never changed how much you mean to me. It has only made me realize how important you are and how much I miss having you in my life.
+
+I also want to be honest about something that's been hurting me. Seeing you duo in ML with another girl made my heart ache. I know I can't assume what it means, but it made me feel insecure. I started comparing myself to her and wondering if she has qualities that I don't have or if she's able to make you happier in ways I couldn't. Those thoughts have been painful, even though I know they're coming from my own fears and insecurities.
+
+I'm not telling you this to make you feel guilty or to control who you spend time with. I just wanted to be honest about how I feel because I don't want to hide my emotions from you.
+
+I know saying "I'm sorry" isn't enough to fix everything. That's why I'm choosing to work on myself instead of only making promises. I want to become a better person not just for you, but for myself too. I want to learn from my mistakes, communicate better, be more patient, understand you more, and become someone who brings peace instead of pain. I know growth takes time, but I'm willing to do the work every single day.
+
+If one day your heart finds room to forgive me, I would be grateful. And if life gives us another chance, I promise I'll treasure it with everything I have. I can't promise to be perfect, but I can promise to keep growing, to keep learning, and to love you with honesty, respect, and sincerity.
+
+I love you more than words can ever explain. My heart is still waiting, still hoping, and still choosing you. If you're willing to forgive me and accept me again, I promise I'll do everything I can to become a better version of myself. I don't want to lose what we had, and I pray that this isn't the end of our story.
+
+        </div>
+
+        <div style="text-align:center; margin-top:20px;">
+            <button onclick="goBack()">Back</button>
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+function showMessage(){
+    document.getElementById("homePage").style.display="none";
+    document.getElementById("messagePage").style.display="block";
+}
+
+function goBack(){
+    document.getElementById("messagePage").style.display="none";
+    document.getElementById("homePage").style.display="block";
+}
+</script>
+
+</body>
+</html>
